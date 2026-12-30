@@ -23,7 +23,7 @@
         "illuminate/database": "^11.0|^12.0|^13.0",
         "illuminate/support": "^11.0|^12.0|^13.0",
         "php": "^8.3",
-        "php-mqtt/client": "^2.3"
+        "php-mqtt/client": "^3.0"
     },
     "require-dev": {
         "inertiajs/inertia-laravel": "^3.0",
